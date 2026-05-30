@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENERGY FLAVOR | Não é para os Fracos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Efeito granulado de fundo -->
+    <div class="noise-overlay"></div>
+    
+    <!-- Container para as bolhas de gás -->
+    <div id="bubble-container"></div>
+    
+    <!-- Áudio de Balada (Toca após primeiro clique na tela) -->
+    <audio id="bg-music" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <nav class="navbar">
+        <div class="logo">ENERGY FLAVOR</div>
+        <a href="#buy" class="btn btn-outline">+18 APENAS</a>
+    </nav>
+
+    <!-- Botão Flutuante do WhatsApp -->
+    <a href="https://wa.me/5511999999999" class="whatsapp-float" target="_blank" aria-label="Fale conosco no WhatsApp">
+        <svg viewBox="0 0 32 32" width="32" height="32" fill="white"><path d="M16 2a13 13 0 0 0-11 20l-2 5 5-2a13 13 0 1 0 8-23zm0 24a11 11 0 0 1-6-1l-3 1 1-3a11 11 0 1 1 8 3zm6-8c0 1-2 2-3 2h-1c-2 0-5-2-7-5s-3-5-3-6c0-1 1-2 2-2h1c1 0 1 2 2 3l1 1-1 2c1 2 3 4 5 5l1-1c1-1 2 0 3 1l1 2z"/></svg>
+    </a>
+
+    <header class="hero">
+        <div class="hero-image-container">
+            <!-- Vídeo que toca no hover. Usa a imagem como poster fixo. -->
+            <video class="hover-video hero-img" poster="images/hero.png" muted loop playsinline preload="none">
+                <!-- SUBSTITUA PELO SEU VÍDEO -->
+                <source src="" type="video/mp4">
+            </video>
+            <div class="glow-layer"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="glitch" data-text="NÃO É PARA OS FRACOS">NÃO É PARA OS FRACOS</h1>
+            <p class="subtitle">O sabor inegável da pura energia, feito para a noite. Sem desculpas, sem arrependimentos. Apenas a intensidade bruta e sem censura que você precisa para dominar a madrugada.</p>
+            <a href="#buy" class="btn btn-primary glow-btn">DESBLOQUEIE SUA NOITE</a>
+            <p class="disclaimer">Apenas para maiores de 18 anos. Beba com moderação.</p>
+        </div>
+    </header>
+
+    <section class="positioning">
+        <div class="pos-content">
+            <h2>ENERGY FLAVOR.<br><span class="neon-text">ATITUDE LÍQUIDA.</span></h2>
+            <p>Você supera limites o dia todo. Por que parar quando o sol se põe? Engarrafamos a exata sensação da alta voltagem. Isso não é um energético. Isso é o evento principal. Ousado, eletrizante e feito para quem se recusa a ser mais um.</p>
+            
+            <div class="pillars">
+                <div class="pillar">
+                    <h3>O SABOR</h3>
+                    <p>Aquele soco agressivo e refrescante de "energia" que você quer.</p>
+                </div>
+                <div class="pillar">
+                    <h3>A VIBE</h3>
+                    <p>Combustível noturno puro e sem censura.</p>
+                </div>
+                <div class="pillar">
+                    <h3>A TROPA</h3>
+                    <p>Para quem dita o ritmo e nunca segue a multidão.</p>
+                </div>
+            </div>
+        </div>
+        <div class="pos-image">
+            <video class="hover-video pos-img" poster="images/club.png" muted loop playsinline preload="none">
+                 <!-- SUBSTITUA PELO SEU VÍDEO -->
+                <source src="" type="video/mp4">
+            </video>
+        </div>
+    </section>
+
+    <section class="lifestyle">
+        <div class="life-image">
+             <video class="hover-video life-img" poster="images/crew.png" muted loop playsinline preload="none">
+                 <!-- SUBSTITUA PELO SEU VÍDEO -->
+                <source src="" type="video/mp4">
+            </video>
+        </div>
+        <div class="life-content">
+            <h2>OU VOCÊ ESTÁ DENTRO, <br>OU ESTÁ NO CAMINHO.</h2>
+            <p>Não somos a média. Não ficamos em casa. Isso é um estilo de vida. O corre nunca para, e a comemoração também não. Quando você segura essa lata, o recado tá dado: você veio pra tomar conta. Chama a sua tropa e esquece o resto.</p>
+        </div>
+    </section>
+
+    <section class="social-proof">
+        <h2 class="center">A RUA JÁ SABE.</h2>
+        <div class="testimonials">
+            <div class="testimonial">
+                <p>"Bate diferente. O exato sabor de uma noite épica."</p>
+                <span>- @ReiDaNoite</span>
+            </div>
+            <div class="testimonial">
+                <p>"Finalmente um drink que acompanha minha energia."</p>
+                <span>- @FerroENeon</span>
+            </div>
+            <div class="testimonial">
+                <p>"Quem sabe, sabe."</p>
+                <span>- @OMonstro</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="buy" class="final-cta">
+        <div class="final-content">
+            <h2>PARE DE ASSISTIR.<br>COMECE A VIVER.</h2>
+            <p>A noite está te esperando. Vai encarar?</p>
+            <a href="#buy" class="btn btn-primary glow-btn lg-btn">GARANTA O SEU AGORA</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="legal-disclaimers">
+            <p><strong>+18 APENAS. Este produto contém álcool.</strong></p>
+            <p>Não consuma se for menor de idade.</p>
+            <p>Este é um drink alcoólico, não um energético. Não traz benefícios físicos ou de saúde.</p>
+            <p>Beba com responsabilidade. Conheça seus limites.</p>
+        </div>
+        <p class="copyright">&copy; 2026 Energy Flavor Co. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
